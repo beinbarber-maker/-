@@ -1,0 +1,6 @@
+{
+  "name": "أرباح مشروعي",
+  "description": "تطبيق احترافي لحساب ومتابعة أرباح مشروعك اليومية والشهرية والكلية بالدينار العراقي مع الحفظ التلقائي والربط بالبريد الإلكتروني.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

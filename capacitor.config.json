@@ -1,0 +1,13 @@
+{
+  "appId": "com.beinbarber.arbahmashrooei",
+  "appName": "أرباح مشروعي",
+  "webDir": "dist",
+  "backgroundColor": "#031912",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#031912",
+    "allowMixedContent": false
+  }
+}
